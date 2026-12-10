@@ -1,0 +1,3279 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass extbook
+\begin_preamble
+\usepackage[alf]{abntex2cite}
+% Added by lyx2lyx
+% added by lyx2lyx for converted index entries
+\@ifundefined{textmu}
+ {\usepackage{textcomp}}{}
+\end_preamble
+\use_default_options true
+\master Mestre-V2.lyx
+\maintain_unincluded_children no
+\language brazilian
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement ph
+\float_alignment class
+\paperfontsize 12
+\spacing onehalf
+\use_hyperref false
+\papersize a4
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style apalike
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package refstyle
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Índice
+\shortcut idx
+\color #008000
+\end_index
+\paperwidth 210mm
+\paperheight 297mm
+\leftmargin 30mm
+\topmargin 25mm
+\rightmargin 20mm
+\bottommargin 20mm
+\secnumdepth 2
+\tocdepth 2
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 2
+\paperpagestyle default
+\tablestyle default
+\tracking_changes true
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\author 258712344 "fabia"
+\end_header
+
+\begin_body
+
+\begin_layout Chapter
+Concepção
+\begin_inset CommandInset label
+LatexCommand label
+name "chap:Concepção"
+
+\end_inset
+
+
+\begin_inset Index idx
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+Concepção
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Apresenta-se neste capítulo a concepção e a especificação do sistema modelado e desenvolvido.
+ Esta fase inicial,
+ classificada por 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "pressman2016"
+literal "true"
+
+\end_inset
+
+ como o alicerce da engenharia de requisitos,
+ é o momento determinante onde o escopo do projeto é delimitado e as necessidades abstratas do problema são traduzidas em definições técnicas concretas.
+ A concepção não se resume apenas a um planejamento preliminar,
+ mas envolve um esforço analítico para identificar os atores envolvidos,
+ compreender as restrições do domínio e estabelecer as funcionalidades fundamentais que guiarão todo o ciclo de construção do software.
+\end_layout
+
+\begin_layout Standard
+O resultado desta etapa consolida-se em um conjunto formal de especificações que definem a identidade do Software Educacional com Interface Interativa.
+ Neste contexto,
+ detalha-se como a ferramenta deve operar para cumprir sua missão pedagógica de auxiliar na análise de Engenharia de Reservatórios,
+ estabelecendo os requisitos necessários para a modelagem computacional da solução analítica de 
+\emph on
+Buckley-Leverett
+\emph default
+.
+ O objetivo é assegurar que o produto final ofereça não apenas precisão matemática,
+ mas também a interatividade necessária para a visualização dinâmica do avanço da frente de saturação.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage pagebreak
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Nome do sistema/produto
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Nome do sistema/produto"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A definição formal da identidade do software é essencial para comunicar seu propósito e delimitar seu escopo de atuação dentro do contexto educacional e tecnológico.
+ A Tabela 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:Nome-do-sistema/produto"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ apresenta a nomenclatura oficial adotada para o sistema,
+ seus componentes estruturantes e a missão que orienta seu desenvolvimento.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Nome do sistema/produto
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:Nome-do-sistema/produto"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="3cm">
+<column alignment="center" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Nome
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Software Educacional Interativo para Implementação Computacional do Método das Características:
+ Solução Analítica de Buckley-Leverett
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Componentes principais
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Enumerate
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+Interface Gráfica do Usuário (GUI):
+ Desenvolvida no 
+\family default
+\series default
+\shape default
+\size default
+\emph on
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+framework
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+ Qt,
+ responsável pela interação homem-máquina e entrada de dados.
+\end_layout
+
+\begin_layout Enumerate
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+Núcleo de Processamento Analítico:
+ Módulo em C++ responsável pela implementação dos algoritmos do Método das Características (MOC) e da construção da 
+\change_deleted 258712344 1787334383
+tangente de Welge
+\change_inserted 258712344 1787334383
+condição de choque
+\change_unchanged
+.
+\end_layout
+
+\begin_layout Enumerate
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+Módulo de Visualização de Dados:
+ Sistema de renderização gráfica em tempo real (baseado na biblioteca 
+\family typewriter
+\series default
+\shape default
+\size default
+\emph default
+\nospellcheck on
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+QCustomPlot
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+) para exibição das curvas de fluxo e perfis de saturação.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Missão
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Proporcionar uma plataforma computacional interativa para a modelagem e visualização do deslocamento imiscível linear,
+ facilitando a assimilação dos fundamentos teóricos da Engenharia de Reservatórios e permitindo a análise rápida de sensibilidade em projetos de injeção de água.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage pagebreak
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Especificação
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Especificação"
+
+\end_inset
+
+
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Especificação
+\end_layout
+
+\end_inset
+
+
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+especificação
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A especificação do sistema delimita as fronteiras da solução tecnológica,
+ descrevendo o comportamento esperado do software e suas interações com o usuário.
+ Segundo 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "sommerville2011"
+literal "true"
+
+\end_inset
+
+,
+ esta etapa é fundamental para documentar os serviços que o sistema deve fornecer e as restrições sob as quais deve operar.
+ Neste trabalho,
+ a especificação define uma ferramenta computacional analítica com Interface Gráfica (GUI),
+ projetada para abstrair a complexidade matemática inerente ao modelo de deslocamento imiscível linear.
+\end_layout
+
+\begin_layout Standard
+O sistema proposto destaca-se pela flexibilidade na entrada de dados.
+ Diferentemente de ferramentas rígidas,
+ a solução permite que o usuário opte entre dois modos de operação:
+ a importação direta de arquivos externos (tabelas em 
+\family typewriter
+\nospellcheck on
+.txt
+\family default
+\nospellcheck default
+ ) para usuários que já possuem dados consolidados,
+ ou a inserção manual de parâmetros através de formulários intuitivos na interface gráfica.
+\end_layout
+
+\begin_layout Standard
+No que tange ao núcleo de processamento,
+ o software adota uma arquitetura extensível capaz de suportar múltiplos modelos de permeabilidade relativa.
+ A implementação apresenta seleção dinâmica de modelos de permeabilidade relativa —
+ com ênfase primária no modelo de 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Corey1954"
+literal "true"
+
+\end_inset
+
+,
+ amplamente utilizado devido à sua simplicidade e base física,
+ mas também incorpora correlações paramétricas avançadas para maior precisão em cenários complexos,
+ como o modelo LET
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Abreviaturas
+\end_layout
+
+\end_inset
+
+LET
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Lombez,
+ Escovedo e Trindade
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand citep
+key "Lombez2008"
+literal "true"
+
+\end_inset
+
+ e o modelo de Chierici 
+\begin_inset CommandInset citation
+LatexCommand citep
+key "Chierici1984"
+literal "true"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Independentemente do modelo escolhido,
+ o cálculo da curva de fluxo fracionário (
+\begin_inset Formula $f_{w}$
+\end_inset
+
+) e a determinação do Perfil de saturação através do Método de Características (MOC) são executados automaticamente.
+ Por fim,
+ diferentemente de abordagens que dependem de softwares externos para a plotagem de dados (como Excel ou Gnuplot),
+ a especificação deste projeto exige que a visualização dos resultados seja imediata e integrada.
+ O sistema deve renderizar gráficos interativos de 
+\begin_inset Formula $f_{w}\times S_{w}$
+\end_inset
+
+
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $S_{w}$
+\end_inset
+
+
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Saturação de água (adimensional)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ e perfis de saturação 
+\begin_inset Formula $S_{w}\times x$
+\end_inset
+
+
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\change_inserted 258712344 1785812931
+
+\begin_inset Formula $x$
+\end_inset
+
+
+\change_unchanged
+ 
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Comprimento,
+ dist
+\change_inserted 258712344 1787334503
+ância (metros)
+\change_unchanged
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ na própria janela da aplicação,
+ proporcionando um ambiente de simulação autocontido (
+\emph on
+standalone
+\emph default
+) que favorece a análise comparativa entre diferentes correlações empíricas.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage pagebreak
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Requisitos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Requisitos
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Requisitos"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A etapa de engenharia de requisitos é fundamental para traduzir a necessidade física de simular o deslocamento de fluidos em especificações técnicas de software.
+ Segundo 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "pressman2016"
+literal "true"
+
+\end_inset
+
+,
+ o entendimento claro dos requisitos estabelece a base para todas as etapas subsequentes de design e implementação.
+\end_layout
+
+\begin_layout Standard
+Para o desenvolvimento desta ferramenta,
+ os requisitos foram divididos em duas categorias:
+ funcionais,
+ que descrevem as capacidades matemáticas e interativas do sistema (cálculo do MOC,
+ plotagem de curvas);
+ e não funcionais,
+ que definem as restrições de desempenho,
+ usabilidade e arquitetura (uso de C++,
+ tempo de resposta).
+\end_layout
+
+\begin_layout Standard
+A correta definição destes requisitos assegura que o software final não apenas resolva as equações de 
+\emph on
+Buckley-Leverett
+\emph default
+,
+ mas o faça de maneira didática e responsiva para o usuário.
+\end_layout
+
+\begin_layout Subsection
+Requisitos funcionais
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Requisitos funcionais
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Requisitos-funcionais"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Os requisitos funcionais (RF
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Abreviaturas
+\end_layout
+
+\end_inset
+
+RF
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Requisitos Funcionais
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+) detalham as operações que o sistema deve ser capaz de realizar para cumprir sua missão educacional.
+ Conforme definido por 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "sommerville2011"
+literal "true"
+
+\end_inset
+
+,
+ tais requisitos descrevem o que o sistema deve fazer,
+ como deve reagir a entradas específicas e como deve se comportar em situações particulares.
+ A Tabela 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:Requisitos-funcionais"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ lista as funcionalidades mapeadas para este projeto,
+ abrangendo desde a entrada flexível de dados petrofísicos até a lógica complexa de verificação de estabilidade da frente de choque e a renderização gráfica dos resultados.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="2" columns="2">
+<features islongtable="true" longtabularalignment="center">
+<column alignment="block" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row endfirsthead="true" caption="true">
+<cell multicolumn="1" alignment="block" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Requisitos funcionais
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:Requisitos-funcionais"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" mroffset="2cm" alignment="block" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\align center
+
+\series bold
+RF-01
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve permitir a entrada manual de dados petrofísicos (porosidade,
+ saturações irredutíveis) e propriedades dos fluidos (viscosidades) através de formulários na interface gráfica.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RF-02
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve permitir o carregamento de dados de permeabilidade relativa de duas formas:
+ (a) Importação de arquivos (
+\family typewriter
+\nospellcheck on
+.txt
+\family default
+\nospellcheck default
+) contendo tabelas ou parâmetros;
+ (b) Inserção manual de parâmetros na interface.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RF-03
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve implementar algoritmos para calcular permeabilidades relativas baseados nos modelos:
+ Corey,
+ LET,
+ Chierici e Interpolação de Tabelas.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RF-04
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve validar os dados de entrada,
+ impedindo cálculos com valores fisicamente inconsistentes e alertando o usuário.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RF-05
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve recalcular instantaneamente a Razão de Mobilidade (
+\begin_inset Formula $M$
+\end_inset
+
+
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\change_inserted 258712344 1785812959
+ 
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+
+\begin_inset Formula $M$
+\end_inset
+
+
+\change_unchanged
+
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+ 
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Razão de mobilidade (adimensional)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+) [adimensional] e atualizar todos os gráficos sempre que o usuário alterar os valores de viscosidade (
+\begin_inset Formula $\mu_{o},\mu_{w}$
+\end_inset
+
+)[Pa.s]
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\change_inserted 258712344 1785812978
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+
+\begin_inset Formula $\mu_{o}$
+\end_inset
+
+
+\change_unchanged
+
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+ 
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Viscosidade do óleo (Pa.s)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\change_inserted 258712344 1785812991
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+
+\begin_inset Formula $\mu_{w}$
+\end_inset
+
+
+\change_unchanged
+
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+ 
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Viscosidade da água (Pa.s)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ na interface.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RF-06
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve permitir a alteração dinâmica dos parâmetros dos modelos analíticos (Corey,
+ LET,
+ Chierici) na interface,
+ atualizando os gráficos em tempo real para análise de sensibilidade (molhabilidade).
+ Nota:
+ Para o modelo de Tabela,
+ os dados permanecem estáticos.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RF-07
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve calcular a curva de Fluxo Fracionário Generalizada (
+\begin_inset Formula $f_{w}$
+\end_inset
+
+),
+ incorporando (opcionalmente) os termos de gradiente de segregação gravitacional (
+\begin_inset Formula $\Delta\rho g\sin\alpha$
+\end_inset
+
+).
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+ 
+\change_inserted 258712344 1785813038
+
+\begin_inset Formula $\Delta\rho$
+\end_inset
+
+
+\change_unchanged
+
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Variação das massas específicas (
+\change_inserted 258712344 1785813102
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+
+\begin_inset Formula $kg/m^{3}$
+\end_inset
+
+
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+)
+\change_unchanged
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\change_inserted 258712344 1785813046
+
+\begin_inset Formula $g$
+\end_inset
+
+
+\change_unchanged
+ 
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Gravidade (m²/s)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\alpha$
+\end_inset
+
+
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Ângulo de inclinação do reservatório (radianos)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RF-08
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve calcular as velocidades de avanço e o perfil preliminar de saturação utilizando a solução geral do Método das Características (MOC).
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RF-09
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve analisar a estabilidade física da solução MOC.
+ Caso identifique multivaloração,
+ deve aplicar o método da 
+\change_deleted 258712344 1787333971
+Tangente de Welge 
+\change_inserted 258712344 1787333971
+Condição de choque 
+\change_unchanged
+para definir a frente de choque (
+\begin_inset Formula $S_{wf}$
+\end_inset
+
+);
+ caso contrário,
+ deve manter a solução direta.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RF-10
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve simular e renderizar graficamente o cenário de injeção 1D entre um 
+\change_deleted 258712344 1787362854
+poço
+\change_unchanged
+ injetor e um 
+\change_deleted 258712344 1787362854
+poço
+\change_unchanged
+ produtor,
+ aplicando o perfil de saturação resultante.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RF-11
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve gerar o gráfico da Curva de Fluxo Fracionário (
+\begin_inset Formula $f_{w}\times S_{w}$
+\end_inset
+
+) indicando visualmente o ponto de tangência quando este for calculado.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Requisitos não funcionais
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Requisitos não funcionais
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Requisitos-não-funcionais"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align block
+Enquanto os requisitos funcionais definem 
+\emph on
+'o que'
+\emph default
+ o sistema faz,
+ os requisitos não funcionais (RNF
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Abreviaturas
+\end_layout
+
+\end_inset
+
+RNF
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Requisitos não funcionais
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+) estabelecem 
+\emph on
+'como'
+\emph default
+ ele deve se comportar,
+ impondo restrições aos serviços oferecidos pelo sistema 
+\begin_inset CommandInset citation
+LatexCommand citep
+key "sommerville2011"
+literal "true"
+
+\end_inset
+
+.
+ A Tabela 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:Requisitos-não-funcionais"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ apresenta as restrições arquiteturais adotadas.
+ A escolha pela linguagem C++
+\change_inserted 258712344 1787334568
+ 
+\change_unchanged
+(padrão C++17) e pelo 
+\emph on
+framework
+\emph default
+ Qt 6 (RNF-01 e RNF-02),
+ em conjunto com a biblioteca QCustomPlot para a renderização vetorial,
+ justifica-se pela necessidade de alto desempenho computacional para garantir a interatividade em tempo real proposta no RF-06,
+ enquanto o uso do padrão de projeto 
+\emph on
+Strategy
+\emph default
+ (RNF-03) visa garantir a extensibilidade do código para futuros modelos de permeabilidade,
+ seguindo as boas práticas de design de software recomendadas por 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "pressman2016"
+literal "true"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="2" columns="2">
+<features islongtable="true" longtabularalignment="center">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row endfirsthead="true" caption="true">
+<cell multicolumn="1" alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Requisitos não funcionais
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:Requisitos-não-funcionais"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="block" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RNF-01
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O software deve ser desenvolvido utilizando a linguagem C++ (padrão C++17) e o paradigma de Orientação a Objetos para garantir desempenho nos cálculos iterativos.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RNF-02
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+A interface gráfica deve ser construída utilizando o 
+\emph on
+framework
+\emph default
+ Qt (versão 6),
+ assegurando a responsividade dos controles (
+\emph on
+sliders
+\emph default
+ e formulários) e integração nativa com o sistema operacional.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RNF-03
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve implementar o padrão de projeto 
+\emph on
+Strategy
+\emph default
+ para o cálculo de permeabilidade relativa.
+ Isso é mandatório para permitir a alternância limpa entre os algoritmos de Corey,
+ LET,
+ Chierici e Tabelas sem modificar o núcleo do simulador,
+ também assegura que novos modelos matemáticos possam ser adicionados sem modificação do código existente (princípio Aberto-Fechado).
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RNF-04
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+A plotagem dos gráficos deve utilizar a biblioteca 
+\family typewriter
+\nospellcheck on
+QCustomPlot
+\family default
+\nospellcheck default
+,
+ devido à sua capacidade de renderização de alto desempenho,
+ necessária para a atualização instantânea das curvas durante a análise de sensibilidade.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RNF-05
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve garantir um tempo de resposta inferior a 
+\begin_inset Formula $200ms$
+\end_inset
+
+ para o recálculo e re-renderização dos gráficos ao alterar parâmetros via interface,
+ proporcionando uma sensação de continuidade (tempo real).
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RNF-06
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O sistema deve possuir tratamento de exceções para a leitura de arquivos externos (
+\family typewriter
+\nospellcheck on
+.txt
+\family default
+\nospellcheck default
+),
+ garantindo que formatações incorretas ou dados corrompidos não encerrem a aplicação abruptamente,
+ mas exibam mensagens de erro claras.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset VSpace medskip
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="block" valignment="top" width="12cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+RNF-07
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="block" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+O software deve ser compilável e executável tanto em ambientes 
+\emph on
+Windows
+\emph default
+ quanto Linux,
+ sem necessidade de refatoração do código fonte.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Casos de uso
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Casos-de-uso"
+
+\end_inset
+
+
+\begin_inset Index idx
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+Casos de uso
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A modelagem de casos de uso é utilizada para descrever a interação entre o usuário (ator) e o sistema,
+ abstraindo a complexidade do código fonte para focar no fluxo de eventos e nos objetivos do usuário 
+\begin_inset CommandInset citation
+LatexCommand citep
+key "pressman2016"
+literal "true"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+A Tabela 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:Exemplo-de-um-caso-de-uso (tabela)"
+nolink "false"
+
+\end_inset
+
+ detalha o cenário principal de utilização do software:
+ 'Simulação de Injeção 1D e Análise de Sensibilidade'.
+ Este caso de uso captura o fluxo completo de trabalho de um engenheiro de reservatórios,
+ desde a configuração das propriedades da rocha até a análise do tempo de 
+\change_deleted 258712344 1787334015
+ruptura
+\change_inserted 258712344 1787334015
+irrupção
+\change_unchanged
+ (
+\emph on
+breakthrough
+\emph default
+).
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="6" columns="2">
+<features islongtable="true" longtabularalignment="center">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="left" valignment="top" width="70text%">
+<row caption="true">
+<cell multicolumn="1" alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Caso de uso geral
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:Exemplo-de-um-caso-de-uso (tabela)"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Nome do caso de uso:
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Simulação de Injeção 1D e Análise de Sensibilidade
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Ator Principal:
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Usuário (Estudante de Engenharia ou Engenheiro de Reservatórios)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Pré-condições:
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+O software deve estar inicializado e pronto para receber dados.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Etapas:
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Enumerate
+
+\size footnotesize
+Entrada de Dados de Fluidos e Rocha:
+ O usuário insere manualmente na interface as propriedades escalares dos fluidos (viscosidades 
+\begin_inset Formula $\mu_{o},\mu_{w}$
+\end_inset
+
+,
+ massas específicas) e do reservatório (porosidade 
+\begin_inset Formula $\phi$
+\end_inset
+
+ [
+\change_deleted 258712344 1785813133
+P
+\change_inserted 258712344 1785813133
+p
+\change_unchanged
+orcentagem]
+\size default
+
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\change_inserted 258712344 1785813121
+
+\size footnotesize
+ 
+\begin_inset Formula $\phi$
+\end_inset
+
+
+\change_unchanged
+
+\size default
+ 
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Porosidade (porcentagem)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\size footnotesize
+,
+ permeabilidade absoluta 
+\begin_inset Formula $K$
+\end_inset
+
+ [m²]
+\size default
+
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\change_inserted 258712344 1785813131
+
+\size footnotesize
+ 
+\begin_inset Formula $K$
+\end_inset
+
+
+\change_unchanged
+
+\size default
+ 
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Permeabilidade absoluta (m²)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\size footnotesize
+,
+ saturações irredutíveis e área/distância).
+\end_layout
+
+\begin_layout Enumerate
+
+\size footnotesize
+Definição da Permeabilidade Relativa:
+ O usuário define a origem das curvas de permeabilidade:   
+\end_layout
+
+\begin_deeper
+\begin_layout Enumerate
+
+\size footnotesize
+Opção A (Modelos Analíticos):
+ Seleciona Corey,
+ LET ou Chierici e ajusta os parâmetros (ex:
+ expoentes 
+\begin_inset Formula $n_{o},n_{w}$
+\end_inset
+
+
+\size default
+[adimensional]
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\change_inserted 258712344 1785813144
+
+\begin_inset Formula $n_{o}$
+\end_inset
+
+
+\change_unchanged
+ 
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Expoente de Corey para a fase oleica (adimensional)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Símbolos
+\end_layout
+
+\end_inset
+
+
+\change_inserted 258712344 1785813150
+
+\begin_inset Formula $n_{w}$
+\end_inset
+
+
+\change_unchanged
+ 
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+Expoente de Corey para a fase aquosa (adimensional)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\size footnotesize
+) diretamente na tela.   
+\end_layout
+
+\begin_layout Enumerate
+
+\size footnotesize
+Opção B (Dados Externos):
+ Seleciona a opção de importação e carrega um arquivo (
+\family typewriter
+\nospellcheck on
+.txt
+\family default
+\nospellcheck default
+) contendo a tabela de permeabilidade relativa.
+\end_layout
+
+\end_deeper
+\begin_layout Enumerate
+
+\size footnotesize
+Análise de Sensibilidade (Interatividade):
+ O usuário altera parâmetros críticos (ex:
+ viscosidade do óleo) na interface.
+ O sistema recalcula instantaneamente a Razão de Mobilidade (
+\begin_inset Formula $M$
+\end_inset
+
+) e atualiza o gráfico de Fluxo Fracionário (
+\begin_inset Formula $f_{w}$
+\end_inset
+
+),
+ permitindo a visualização imediata do impacto na eficiência de varrido.
+\end_layout
+
+\begin_layout Enumerate
+
+\size footnotesize
+Execução do MOC:
+ O sistema calcula as velocidades de avanço para cada saturação utilizando a solução geral do Método das Características (MOC).
+\end_layout
+
+\begin_layout Enumerate
+
+\size footnotesize
+Verificação de Estabilidade:
+ O sistema analisa o perfil gerado pelo MOC para detectar multivaloração (curva S).
+\end_layout
+
+\begin_deeper
+\begin_layout Enumerate
+
+\size footnotesize
+Se Instável:
+ O sistema aplica a Condição de choque para determinar a saturação da frente de choque (
+\begin_inset Formula $S_{wf}$
+\end_inset
+
+) e corrige o perfil.   
+\end_layout
+
+\begin_layout Enumerate
+
+\size footnotesize
+Se Estável (Rarefação):
+ O sistema mantém a solução direta do MOC.
+\end_layout
+
+\end_deeper
+\begin_layout Enumerate
+
+\size footnotesize
+Renderização do Cenário:
+ O sistema projeta o perfil de saturação final na distância definida entre 
+\change_deleted 258712344 1787362872
+o poço
+\change_inserted 258712344 1787362872
+a face
+\change_unchanged
+ injetor
+\change_inserted 258712344 1787362876
+a
+\change_unchanged
+ e o produtor
+\change_inserted 258712344 1787362877
+a
+\change_unchanged
+,
+ exibindo o avanço da frente em função do tempo ou volume injetado.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Cenários alternativos:
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Enumerate
+
+\size footnotesize
+Inclusão de Gravidade:
+ O usuário ativa os termos da Equação Generalizada na interface.
+ O sistema recalcula a curva 
+\begin_inset Formula $f_{w}$
+\end_inset
+
+ considerando o ângulo de inclinação (Gravidade),
+ alterando o critério de formação do choque.
+\end_layout
+
+\begin_layout Enumerate
+
+\size footnotesize
+Erro na Leitura de Arquivo:
+ Caso o usuário importe um arquivo mal formatado na Etapa 2,
+ o sistema exibe um alerta de erro e reverte para o modelo padrão (Corey),
+ impedindo o travamento da aplicação.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Diagrama de caso de uso geral
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec: Diagrama de caso de uso geral"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O Diagrama de Caso de Uso Geral,
+ apresentado na Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "cap:Diagrama-caso-uso-geral"
+nolink "false"
+
+\end_inset
+
+,
+ oferece uma visão macroscópica das funcionalidades do sistema.
+ A estrutura visual foi organizada de forma hierárquica para refletir o fluxo lógico de uma simulação de engenharia,
+ integrando as definições de múltiplos modelos de permeabilidade como Corey 
+\begin_inset CommandInset citation
+LatexCommand citep
+key "Corey1954"
+literal "true"
+
+\end_inset
+
+,
+ LET 
+\begin_inset CommandInset citation
+LatexCommand citep
+key "Lombez2008"
+literal "true"
+
+\end_inset
+
+ e Chierici 
+\begin_inset CommandInset citation
+LatexCommand citep
+key "Chierici1984"
+literal "true"
+
+\end_inset
+
+ diretamente na etapa de configuração.
+ Esta organização demonstra que o software não é apenas uma ferramenta de cálculo,
+ mas um ambiente integrado de análise.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename imagens/diagrama-de-caso-de-uso-geral.png
+	lyxscale 10
+	width 100text%
+	special height=0.8\textheight
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Diagrama de caso de uso – Caso de uso geral
+\begin_inset CommandInset label
+LatexCommand label
+name "cap:Diagrama-caso-uso-geral"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Diagrama de caso de uso específico
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec: Diagrama de caso de uso específico"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para detalhar a complexidade do sistema,
+ a modelagem foi dividida em dois diagramas específicos que cobrem,
+ respectivamente,
+ a entrada de dados (gerenciamento de propriedades) e o processamento matemático (motor de simulação).
+\end_layout
+
+\begin_layout Subsubsection
+Diagrama de caso de uso específico um
+\end_layout
+
+\begin_layout Standard
+A Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "cap:Diagrama-de-caso-de-uso-especifico:Gerenciamento de Propriedades e Interatividade"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ detalha o subsistema de 'Gerenciamento de Propriedades',
+ estabelecendo a rastreabilidade direta com o Teste 1 do Capítulo 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "chap:Teste"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+ Este diagrama ilustra o cumprimento dos requisitos de flexibilidade (RF-02) e extensibilidade (RNF-03).
+ A estrutura evidencia a etapa de configuração onde o usuário seleciona a fonte dos dados de permeabilidade relativa,
+ focando-se,
+ neste cenário de validação,
+ na importação direta de dados experimentais via arquivos externos (
+\family typewriter
+\nospellcheck on
+.txt
+\family default
+\nospellcheck default
+).
+\end_layout
+
+\begin_layout Standard
+Adicionalmente,
+ o diagrama destaca o ciclo de 'Análise de Sensibilidade' (RF-06).
+ A modelagem demonstra que a alteração de parâmetros de viscosidade na interface permite a exploração rápida de cenários,
+ onde o motor de cálculo é acionado sob demanda pelo usuário.
+ Para validar a resiliência desta interatividade,
+ o caso de uso prevê a extensão operacional em três condições fluidodinâmicas distintas,
+ conforme homologado no Teste 1:
+ deslocamento com razão unitária (Cenário A),
+ razão desfavorável (Cenário B) e razão extrema (Cenário C).
+ Esta arquitetura de execução sob demanda garante que o processamento matemático intensivo (cálculo de 
+\begin_inset Formula $f_{w}$
+\end_inset
+
+ e MOC) ocorra apenas quando os parâmetros estiverem validados,
+ otimizando o uso de recursos computacionais e evitando instabilidades gráficas durante a edição das variáveis.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename imagens/diagrama-de-caso-de-uso-especifico-um.png
+	lyxscale 10
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Diagrama de caso de uso específico um – Validação com Modelo Tabelado (Teste 1)
+\begin_inset CommandInset label
+LatexCommand label
+name "cap:Diagrama-de-caso-de-uso-especifico:Gerenciamento de Propriedades e Interatividade"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Diagrama de caso de uso específico dois
+\end_layout
+
+\begin_layout Standard
+Complementarmente,
+ a Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Diagrama-de-caso-de-uso-especifico:Motor de Simulação de Deslocamento"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ aapresenta o subsistema do 'Motor de Simulação',
+ focando no rigor físico do algoritmo de avanço frontal e estabelecendo rastreabilidade direta com o Teste 2 do Capítulo 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "chap:Teste"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+ O fluxo de configuração explicita a entrada de dados baseada no modelo de permeabilidade relativa de Corey,
+ importada pelo usuário por meio de arquivo de texto (
+\family typewriter
+\nospellcheck on
+.txt
+\family default
+\nospellcheck default
+).
+ O fluxo principal (caso de uso base) consiste no 'Cálculo da Solução Analítica Direta',
+ responsável pela execução primária do Método das Características (MOC) e pela derivação da curva de fluxo fracionário.
+\end_layout
+
+\begin_layout Standard
+O ponto crítico de validação arquitetural e física deste diagrama é a modelagem do relacionamento entre o MOC e o caso de uso 'Verificar Condição de Entropia'.
+ Na sintaxe da UML
+\begin_inset Nomenclature
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Abreviaturas
+\end_layout
+
+\end_inset
+
+UML
+\begin_inset Argument post:1
+status open
+
+\begin_layout Plain Layout
+
+\change_inserted 258712344 1785813166
+
+\emph on
+\lang english
+Unified Modeling Language
+\change_unchanged
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ (
+\emph on
+\lang english
+Unified Modeling Language
+\emph default
+\lang brazilian
+) ,
+ o relacionamento de extensão (
+\family typewriter
+\nospellcheck on
+<<estende>>
+\family default
+\nospellcheck default
+) é empregado para descrever um comportamento que não é obrigatório no fluxo principal,
+ mas que é inserido condicionalmente a partir de um ponto de extensão (
+\emph on
+extension point
+\emph default
+).
+ Neste projeto,
+ o ponto de extensão é a validação da integridade da frente de avanço.
+\end_layout
+
+\begin_layout Standard
+O software não aplica a técnica construtiva da 
+\change_deleted 258712344 1787333967
+Tangente de Welge 
+\change_inserted 258712344 1787333967
+Condição de choque 
+\change_unchanged
+de forma indiscriminada a toda simulação.
+ A invocação da classe 
+\family typewriter
+\nospellcheck on
+CWelge
+\family default
+\nospellcheck default
+ atua como essa extensão condicional que é ativada exclusivamente se a avaliação da Condição de Entropia detectar que o perfil de saturação gerado pelo MOC apresentar instabilidade física (multivaloração) caracterizando o comportamento de quebra de onda ou choque.
+ Esta abordagem assegura que a arquitetura do simulador diferencie e processe corretamente dois fenômenos distintos:
+ deslocamentos puramente dispersivos (onde o fluxo principal de MOC é suficiente) e deslocamentos com formação de frentes de choque instáveis (que disparam a extensão de entropia),
+ culminando no cálculo preciso do tempo de 
+\change_deleted 258712344 1787334017
+ruptura
+\change_inserted 258712344 1787334017
+irrupção
+\change_unchanged
+ (
+\emph on
+breakthrough
+\emph default
+) e da eficiência de recuperação em todos os cenários.
+\end_layout
+
+\begin_layout Standard
+Para atestar o comportamento cinemático frente às forças de segregação,
+ o caso de uso prevê a extensão do cenário base de injeção em três configurações topográficas,
+ conforme homologado no Teste 2:
+ escoamento puramente horizontal (Cenário A),
+ injeção ascendente sujeita ao retardo gravitacional (Cenário B) e injeção descendente acelerada pelo declive estrutural (Cenário C).
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename imagens/diagrama-de-caso-de-uso-especifico-dois.png
+	lyxscale 10
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Diagrama de caso de uso específico dois – Acoplamento Gravitacional e Modelo de Corey (Teste 2)
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Diagrama-de-caso-de-uso-especifico:Motor de Simulação de Deslocamento"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Diagrama de caso de uso específico três
+\end_layout
+
+\begin_layout Standard
+A Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Diagrama-de-caso"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ esquematiza o terceiro fluxo operacional da arquitetura,
+ estabelecendo a rastreabilidade direta com o Teste 3 do Capítulo 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "chap:Teste"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+ Este diagrama descreve o subsistema de saída de dados,
+ focando na Geração de Relatórios e Diagnósticos frente a formulações empíricas complexas.
+ O fluxo de entrada é deflagrado pela importação,
+ via arquivo de texto (
+\family typewriter
+\nospellcheck on
+.txt
+\family default
+\nospellcheck default
+),
+ dos parâmetros de forma,
+ elevação e translação correspondentes ao modelo racional de Lombez,
+ Escovedo e Trindade (LET).
+\end_layout
+
+\begin_layout Standard
+O compromisso funcional modelado neste cenário assegura que o sistema é capaz de processar as ramificações não-lineares da curva LET e compilar os indicadores de 
+\change_deleted 258712344 1787334018
+ruptura
+\change_inserted 258712344 1787334018
+irrupção
+\change_unchanged
+ (
+\emph on
+breakthrough
+\emph default
+) em um relatório técnico estruturado.
+ A modelagem evidencia a transição entre o cálculo contínuo da 
+\change_deleted 258712344 1787333992
+tangente de Welge 
+\change_inserted 258712344 1787333992
+condição de choque 
+\change_unchanged
+e a exportação dos diagnósticos de engenharia,
+ atestando a confiabilidade da ferramenta na documentação analítica do escoamento imiscível.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename imagens/diagrama-de-caso-de-uso-especifico-tres.png
+	lyxscale 10
+	width 100text%
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Diagrama de caso de uso específico três – Geração de Relatórios e Modelo LET (Teste 3)
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Diagrama-de-caso"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Diagrama de caso de uso específico quatro
+\end_layout
+
+\begin_layout Standard
+A Figura 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Diagrama-de-caso-1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ consolida o quarto e último fluxo operacional do sistema,
+ assegurando a rastreabilidade conjunta com o Teste 4 e o Teste de Portabilidade (Seção 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:Teste-de-Portabilidade"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+) do Capítulo 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "chap:Teste"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+ O fluxo de configuração é iniciado mediante a seleção e importação,
+ estritamente via arquivo de texto (
+\family typewriter
+\nospellcheck on
+.txt
+\family default
+\nospellcheck default
+),
+ das constantes de curvatura exponencial que regem o modelo de Chierici.
+\end_layout
+
+\begin_layout Standard
+O diagrama modela o compromisso de estabilidade algorítmica frente a formulações empíricas com limites assintóticos.
+ Evidencia-se a invocação da rotina interna de limitação matemática (
+\emph on
+clamping
+\emph default
+),
+ um requisito operacional para prevenir singularidades divisionais ao calcular a secante de Welge nas proximidades das saturações residuais.
+ Adicionalmente,
+ o caso de uso expande a modelagem funcional para incorporar a verificação de infraestrutura,
+ representando o acionamento do simulador em diferentes plataformas operacionais.
+ Este módulo atesta a capacidade de execução multiplataforma,
+ garantindo que o processamento do 
+\emph on
+framework Qt
+\emph default
+ e a precisão do ponto flutuante sejam idênticos em ambientes 
+\emph on
+Linux
+\emph default
+ e 
+\emph on
+Windows
+\emph default
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename imagens/diagrama-de-caso-de-uso-especifico-quatro.png
+	lyxscale 10
+	width 100text%
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Diagrama de caso de uso específico quatro – Modelo Chierici e Portabilidade do Sistema
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Diagrama-de-caso-1"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

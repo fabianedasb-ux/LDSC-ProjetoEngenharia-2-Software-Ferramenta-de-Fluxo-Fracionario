@@ -1,0 +1,410 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass extbook
+\begin_preamble
+\usepackage {graphicx}
+\usepackage {longtable}
+\usepackage {indentfirst}
+\usepackage {listings}
+\renewenvironment{center}{\par\centering}{\par}
+% Comentar linhas abaixo se não estiver usando pacote abntex
+% ou se o pacote ainda não foi instalado.
+% neste caso sugere-se usar citações no padrão apalike (lembra o da anbt).
+\usepackage[alf ,abnt-etal-cite=2 , abnt-year-extra-label=yes , abnt-etal-list=0]{abntcite}
+\usepackage {helvet}
+\renewcommand {\familydefault}{\sfdefault}
+%\usepackage{natbib}
+\usepackage{color}
+\definecolor{azulclaro}{rgb}{0.6,1,1}%   rgb color model
+\end_preamble
+\options normaltoc, sumarioincompleto
+\use_default_options false
+\master Mestre-V2.lyx
+\maintain_unincluded_children no
+\language brazilian
+\language_package default
+\inputencoding iso8859-1
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Título da Monografia - Dissertação - Tese"
+\pdf_author "Nome do Autor"
+\pdf_subject "Descrever assunto"
+\pdf_keywords "Copiar do resumo"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen true
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Índice
+\shortcut idx
+\color #008000
+\end_index
+\paperwidth 210mm
+\paperheight 297mm
+\leftmargin 30mm
+\topmargin 25mm
+\rightmargin 20mm
+\bottommargin 20mm
+\secnumdepth 2
+\tocdepth 1
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle fancy
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Chapter
+Apêndice B:
+ Guia de Operação do Software
+\end_layout
+
+\begin_layout Standard
+Este apêndice descreve os procedimentos necessários para a operação básica do simulador,
+ incluindo a parametrização dos modelos,
+ execução das simulações e extração de resultados.
+\end_layout
+
+\begin_layout Section
+Configuração de Entrada de Dados
+\end_layout
+
+\begin_layout Standard
+O software permite duas formas de entrada para as curvas de permeabilidade relativa:
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Entrada Manual:
+ 
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Selecione a aba correspondente ao modelo desejado (Corey,
+ LET,
+ Chierici ou Tabela).
+ 
+\end_layout
+
+\begin_layout Itemize
+Preencha os campos numéricos (como 
+\begin_inset Formula $S_{wir}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $S_{or}$
+\end_inset
+
+,
+ expoentes ou coeficientes) diretamente nos campos de texto da interface.
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+
+\series bold
+Entrada via Arquivo:
+
+\series default
+ 
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Clique no botão "Carregar Dados" na aba escolhida e selecione o arquivo 
+\family typewriter
+\nospellcheck on
+.txt
+\family default
+\nospellcheck default
+ contendo os parâmetros.
+ 
+\end_layout
+
+\begin_layout Itemize
+O sistema validará automaticamente os dados e atualizará os campos da interface.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+Para garantir a consistência dos gráficos,
+ recomenda-se que,
+ ao utilizar a entrada via arquivo,
+ os campos de 
+\begin_inset Formula $S_{wi}$
+\end_inset
+
+ e 
+\begin_inset Formula $S_{or}$
+\end_inset
+
+ na interface estejam alinhados com os valores contidos no arquivo.
+\end_layout
+
+\begin_layout Section
+Parâmetros Fluidodinâmicos
+\end_layout
+
+\begin_layout Standard
+No painel lateral esquerdo,
+ insira as propriedades físicas do reservatório e dos fluidos:
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Geometria
+\series default
+:
+ 
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Comprimento,
+ área,
+ porosidade e permeabilidade.
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+
+\series bold
+Gravidade
+\series default
+:
+ 
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Insira o ângulo de inclinação (em graus).
+ O software converte automaticamente o valor para radianos para o cálculo da componente gravitacional.
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+
+\series bold
+Propriedades dos Fluidos
+\series default
+:
+ 
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Insira as viscosidades (em Pa.s) e as massas específicas (em kg/m³).
+\end_layout
+
+\end_deeper
+\begin_layout Section
+Execução e Visualização
+\end_layout
+
+\begin_layout Standard
+Após preencher todos os dados,
+ clique primeiro em 
+\begin_inset Quotes eld
+\end_inset
+
+Fluxo fracionário
+\begin_inset Quotes erd
+\end_inset
+
+ e depois no botão "Solução".
+ O software processará o cálculo de 
+\emph on
+Buckley-Leverett
+\emph default
+ e atualizará três gráficos simultâneos:
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Gráfico Superior (Direita)
+\series default
+:
+ 
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Curva de fluxo fracionário (
+\begin_inset Formula $f_{w}$
+\end_inset
+
+) e condição de choque.
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+
+\series bold
+Gráfico Inferior (Esquerda)
+\series default
+:
+ 
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Perfil de saturação espacial.
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+
+\series bold
+Gráfico Inferior (Direita)
+\series default
+:
+ 
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Histórico da eficiência de deslocamento.
+\end_layout
+
+\end_deeper
+\begin_layout Section
+Geração de Relatórios e Temas
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Relatório em PDF
+\series default
+:
+ 
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Clique no menu "Relatório".
+ O simulador compilará automaticamente os indicadores críticos (
+\begin_inset Formula $S_{wf}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $S_{w,bt}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $t_{D,bt}$
+\end_inset
+
+) em um documento PDF formatado.
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+
+\series bold
+Personalização de Tema
+\series default
+:
+ 
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+A interface suporta a alternância de temas (Claro/Escuro) através do menu representado pelos ícones de sol e lua,
+ permitindo maior conforto visual durante a análise de dados.
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+
+\end_layout
+
+\end_body
+\end_document
