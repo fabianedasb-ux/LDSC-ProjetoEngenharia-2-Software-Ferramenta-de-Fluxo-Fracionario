@@ -20,14 +20,14 @@ CSimulador::CSimulador()
 
     // Cascata de inicialização das instâncias dependentes
     _calculadora = new CCalculadoraFluxoFracionario(_mi_o, _mi_w, _modeloPermeabilidade);
-    _welge = new CWelge();
+    _choque = new CChoque();
     _malha = new CMalha();
     _solver = new CSolver();
 
     // Acoplamento da malha de comunicação do motor
     _solver->setMalha(_malha);
     _solver->setCalculadora(_calculadora);
-    _solver->setWelge(_welge);
+    _solver->setChoque(_choque);
 }
 
 // --- Destrutor Seguro ---
@@ -35,7 +35,7 @@ CSimulador::~CSimulador() {
     // Destruição LIFO (Last-In-First-Out) para garantir segurança de ponteiros nulos
     if (_solver) delete _solver;
     if (_malha) delete _malha;
-    if (_welge) delete _welge;
+    if (_choque) delete _choque;
     if (_calculadora) delete _calculadora;
 
     // A política de interface de curvas só pode ser descartada no fim
@@ -125,8 +125,8 @@ CMalha* CSimulador::getMalha() const {
     return _malha;
 }
 
-CWelge* CSimulador::getWelge() const {
-    return _welge;
+CChoque* CSimulador::getChoque() const {
+    return _choque;
 }
 
 CCalculadoraFluxoFracionario* CSimulador::getCalculadora() const {

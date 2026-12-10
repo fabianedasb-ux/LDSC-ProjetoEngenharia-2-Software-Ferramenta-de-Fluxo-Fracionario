@@ -10,7 +10,7 @@
 #include <vector>
 
 // --- Construtor e Destrutor ---
-CSolver::CSolver() : _malha(nullptr), _calc(nullptr), _welge(nullptr) {
+CSolver::CSolver() : _malha(nullptr), _calc(nullptr), _choque(nullptr) {
 }
 
 CSolver::~CSolver() {
@@ -26,15 +26,15 @@ void CSolver::setCalculadora(CCalculadoraFluxoFracionario* calc) {
     _calc = calc;
 }
 
-void CSolver::setWelge(CWelge* welge) {
-    _welge = welge;
+void CSolver::setChoque(CChoque* choque) {
+    _choque = choque;
 }
 
 // --- Algoritmo Base de MOC ---
 void CSolver::calcularPerfilSaturacao(double tempoInjetado, double swi, double sw_max) {
 
     // Verificação de Seguridade Computacional: Checagem contra nullptr
-    if (!_malha || !_calc || !_welge) return;
+    if (!_malha || !_calc || !_choque) return;
 
     _malha->limpar();
     _malha->setTempoAtual(tempoInjetado);
@@ -69,7 +69,7 @@ void CSolver::calcularPerfilSaturacao(double tempoInjetado, double swi, double s
 
     // Passo 2: Verificação da Condição de Entropia de Oleinik
     // Uma onda contínua é válida se a velocidade (derivada) for monotonicamente decrescente.
-    bool necessitaWelge = false;
+    bool necessitaChoque = false;
 
     // Varredura para encontrar violação da entropia (inversão de velocidades) no domínio móvel
     for (size_t i = 1; i < vecSw.size(); ++i) {
@@ -77,7 +77,7 @@ void CSolver::calcularPerfilSaturacao(double tempoInjetado, double swi, double s
             // Se a velocidade da saturação MAIOR for MAIOR que a da saturação MENOR:
             // Ocorre "atropelamento" de ondas (multivaloração irreal). A entropia falhou.
             if (vecVel[i] > vecVel[i - 1]) {
-                necessitaWelge = true;
+                necessitaChoque = true;
                 break;
             }
         }
@@ -88,12 +88,12 @@ void CSolver::calcularPerfilSaturacao(double tempoInjetado, double swi, double s
     double velocidadeChoque = 0.0;
 
     // Árvore de Decisão Metodológica
-    if (necessitaWelge) {
-        // Solução de Choque: A entropia foi violada, invoca-se a tangente de Welge
-        choqueEncontrado = _welge->calcularTangente(_calc, swi, sw_max);
+    if (necessitaChoque) {
+        // Solução de Choque: A entropia foi violada, invoca-se a Condição de choque
+        choqueEncontrado = _choque->calcularTangente(_calc, swi, sw_max);
         if (choqueEncontrado) {
-            swFrente = _welge->getSwFrente();
-            velocidadeChoque = _welge->getInclinacaoChoque();
+            swFrente = _choque->getSwFrente();
+            velocidadeChoque = _choque->getInclinacaoChoque();
         }
     } else {
         // Solução Clássica Contínua: Não há choque (Onda de Rarefação Pura)

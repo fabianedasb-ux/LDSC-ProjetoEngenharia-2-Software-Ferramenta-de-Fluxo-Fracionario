@@ -1,31 +1,31 @@
 /**
- * @file CWelge.cpp
+ * @file CChoque.cpp
  * @brief Implementação dos cálculos de descontinuidade da frente de saturação.
  * @author Fabiane da Silva Barros
  * @date Janeiro 2026
  */
 
-#include "CWelge.h"
+#include "CChoque.h"
 #include <cmath>
 #include <algorithm>
 
 // --- Construtor ---
-CWelge::CWelge()
+CChoque::CChoque()
     : _swFrente(0.0), _swMedia(0.0), _swInicial(0.0), _inclinacaoMax(0.0), _vazaoInjecao(0.0), _area(0.0)
 {
 }
 
 // --- Destrutor ---
-CWelge::~CWelge() {
+CChoque::~CChoque() {
 }
 
 // --- Setter de Condição Inicial ---
-void CWelge::setSwInicial(double swi) {
+void CChoque::setSwInicial(double swi) {
     _swInicial = swi;
 }
 
 // --- Algoritmo Principal de Varredura ---
-bool CWelge::calcularTangente(CCalculadoraFluxoFracionario* calc, double swi, double sw_max) {
+bool CChoque::calcularTangente(CCalculadoraFluxoFracionario* calc, double swi, double sw_max) {
 
     // Reset de segurança do estado geométrico
     _swInicial = swi;
@@ -52,7 +52,7 @@ bool CWelge::calcularTangente(CCalculadoraFluxoFracionario* calc, double swi, do
     // Validação da viabilidade física da injeção (inclinação não nula)
     if (_inclinacaoMax > 1e-6) {
 
-        // O balanço de materiais de Welge permite encontrar a Saturação Média
+        // O balanço de materiais permite encontrar a Saturação Média
         // através do prolongamento da tangente até o eixo fw = 1.0
         double fw_frente = calc->calcularFw(_swFrente);
         _swMedia = _swFrente + (1.0 - fw_frente) / _inclinacaoMax;
@@ -67,14 +67,14 @@ bool CWelge::calcularTangente(CCalculadoraFluxoFracionario* calc, double swi, do
 
 // --- Getters de Diagnóstico ---
 
-double CWelge::getSwFrente() const {
+double CChoque::getSwFrente() const {
     return _swFrente;
 }
 
-double CWelge::getSwMedia() const {
+double CChoque::getSwMedia() const {
     return _swMedia;
 }
 
-double CWelge::getInclinacaoChoque() const {
+double CChoque::getInclinacaoChoque() const {
     return _inclinacaoMax;
 }

@@ -8,7 +8,7 @@
 
 #include "CMalha.h"
 #include "CCalculadoraFluxoFracionario.h"
-#include "CWelge.h" // Dependência necessária para correção da frente
+#include "CChoque.h" // Dependência necessária para correção da frente
 #include <vector>
 
 /**
@@ -25,7 +25,7 @@
  * \f$ x_D(S_w, t_D) = \left( \frac{df_w}{dS_w} \right) \cdot t_D \f$
  *
  * Adicionalmente, o solver orquestra a aplicação da condição de entropia macroscópica por meio
- * do algoritmo de Welge, garantindo o balanço de massa ao resolver a descontinuidade (frente de choque)
+ * do algoritmo de choque, garantindo o balanço de massa ao resolver a descontinuidade (frente de choque)
  * que previne soluções fisicamente impossíveis de múltipla valoração de saturação espacial.
  *
  * @author Fabiane da Silva Barros
@@ -35,7 +35,7 @@ class CSolver {
 private:
     CMalha* _malha;                      ///< Ponteiro para a estrutura de dados onde o perfil temporal espacial será registrado.
     CCalculadoraFluxoFracionario* _calc; ///< Ponteiro associado à máquina de cálculo de estado termodinâmico e derivativo.
-    CWelge* _welge;                      ///< Ponteiro para a interface geométrica do método de Welge e construção do choque de Buckley-Leverett.
+    CChoque* _choque;                      ///< Ponteiro para a interface geométrica do Condição de choque e construção do choque de Buckley-Leverett.
 
 public:
     /**
@@ -47,7 +47,7 @@ public:
     /**
      * @brief Destrutor da classe.
      * A classe opera sob o conceito de agregação forte de ponteiros externos,
-     * logo, o destrutor não executa a deleção física de `_malha`, `_calc` e `_welge` na memória heap.
+     * logo, o destrutor não executa a deleção física de `_malha`, `_calc` e `_choque` na memória heap.
      */
     ~CSolver();
 
@@ -67,9 +67,9 @@ public:
 
     /**
      * @brief Define o resolvedor da singularidade frontal de Buckley-Leverett.
-     * @param welge Ponteiro ativo da técnica construtiva de tangente de Welge.
+     * @param choque Ponteiro ativo da técnica construtiva de Condição de choque.
      */
-    void setWelge(CWelge* welge);
+    void setChoque(CChoque* choque);
 
     // --- Núcleo Computacional ---
 
@@ -80,12 +80,12 @@ public:
      * 1. Limpa os instantes passados armazenados da CMalha.
      * 2. Varre linearmente o domínio de Saturações possíveis da injeção.
      * 3. Projeta a velocidade $v(S_w) = f_w'$ e determina a distância propagada (Método das Características Analítico).
-     * 4. Valida a instabilidade no contorno do perfil utilizando a técnica auxiliar CWelge (Tangente/Entropia).
+     * 4. Valida a instabilidade no contorno do perfil utilizando a técnica auxiliar CChoque (Tangente/Entropia).
      * 5. Corrige numericamente as velocidades irreais que causariam sobreposição da onda de avanço.
      * 6. Registra ordenadamente cada CCelula resultante.
      *
      * @param tempoInjetado Escala temporal (Adimensionalizada em PVI ou volumes porosos).
-     * @param swi Saturação base (Irredutível de água) presente originalmente no reservatório, para restrição construtiva do Choque Welge.
+     * @param swi Saturação base (Irredutível de água) presente originalmente no reservatório, para restrição construtiva do Choque Choque.
      * @param sw_max Teto da onda aquosa (1 - Saturação residual oleica limitadora).
      */
     void calcularPerfilSaturacao(double tempoInjetado, double swi, double sw_max);

@@ -9,7 +9,7 @@
 #include "ICurvasPermeabilidade.h"
 #include "CCalculadoraFluxoFracionario.h"
 #include "CSolver.h"
-#include "CWelge.h"
+#include "CChoque.h"
 #include "CMalha.h"
 #include <string>
 
@@ -36,7 +36,7 @@ private:
     // --- Objetos do Núcleo Matemático (Composição/Agregação) ---
     CSolver* _solver;                           ///< Ponteiro para o motor de resolução de EDPs (MOC).
     CCalculadoraFluxoFracionario* _calculadora; ///< Ponteiro para a calculadora do fluxo fracionário ($f_w$).
-    CWelge* _welge;                             ///< Ponteiro para a lógica geométrica da onda de avanço.
+    CChoque* _choque;                             ///< Ponteiro para a lógica geométrica da onda de avanço.
     CMalha* _malha;                             ///< Ponteiro para a malha de estados espaciais.
     ICurvasPermeabilidade* _modeloPermeabilidade; ///< Ponteiro polimórfico (Strategy) em execução.
 
@@ -114,14 +114,14 @@ public:
      *
      * @param tempoInjetado Tempo acumulado de injeção, tipicamente em volumes porosos.
      * @param swi Saturação de água residual de ancoragem inicial.
-     * @param sw_max Teto da onda final pós-ruptura.
+     * @param sw_max Teto da onda final pós-irrupção.
      */
     void executarSimulacao(double tempoInjetado, double swi, double sw_max);
 
     // --- Recuperação de Contextos (Getters) ---
 
     CMalha* getMalha() const;
-    CWelge* getWelge() const;
+    CChoque* getChoque() const;
     CCalculadoraFluxoFracionario* getCalculadora() const;
     ICurvasPermeabilidade* getModeloPermeabilidade() const;
     double getComprimento() const;

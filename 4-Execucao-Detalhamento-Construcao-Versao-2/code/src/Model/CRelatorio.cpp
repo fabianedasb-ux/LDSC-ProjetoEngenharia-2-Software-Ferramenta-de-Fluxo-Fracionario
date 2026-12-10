@@ -101,19 +101,19 @@ void CRelatorio::registrarDiagnosticoFisico(double nrl, double m, double ng) {
     _textoRelatorio += ss.str();
 }
 
-void CRelatorio::registrarResultadoWelge(double swFrente, double swMedia, double tempoRuptura, double edBt) {
+void CRelatorio::registrarResultadoChoque(double swFrente, double swMedia, double tempoIrrupcao, double edBt) {
     std::stringstream ss;
     ss << std::fixed << std::setprecision(4);
 
-    ss << "<h2>3. Indicadores Críticos do Instante de Ruptura (Breakthrough)</h2>";
+    ss << "<h2>3. Indicadores Críticos do Instante de Irrupção(Breakthrough)</h2>";
     ss << "<div class='card-highlight'>";
-    ss << "Valores analíticos extraídos via Condição de Entropia de Oleinik e Tangente de Welge:";
+    ss << "Valores analíticos extraídos via Condição de Entropia de Oleinik e Condição de choque:";
 
     ss << "<table>";
     ss << "<tr><th width='60%'>Parâmetro de Desempenho (Frente de Choque)</th><th width='20%'>Valor</th><th width='20%'>Unidade</th></tr>";
     ss << "<tr><td>Saturação de Água na Frente de Choque (S<sub>wf</sub>)</td><td class='metric-value'>" << swFrente << "</td><td>adimensional</td></tr>";
-    ss << "<tr><td>Saturação Média de Água na Ruptura (<span style='text-decoration: overline;'>S</span><sub>w,bt</sub>)</td><td class='metric-value'>" << swMedia << "</td><td>adimensional</td></tr>";
-    ss << "<tr><td>Tempo Adimensional de Ruptura (t<sub>D,bt</sub>)</td><td class='metric-value'>" << tempoRuptura << "</td><td>PVI</td></tr>";
+    ss << "<tr><td>Saturação Média de Água na Irrupção(<span style='text-decoration: overline;'>S</span><sub>w,bt</sub>)</td><td class='metric-value'>" << swMedia << "</td><td>adimensional</td></tr>";
+    ss << "<tr><td>Tempo Adimensional de Irrupção(t<sub>D,bt</sub>)</td><td class='metric-value'>" << tempoIrrupcao<< "</td><td>PVI</td></tr>";
 
     ss << std::setprecision(2);
     ss << "<tr><td style='font-weight: bold; color: #1a5276;'>Eficiência de Deslocamento no BT (E<sub>d,bt</sub>)</td><td class='metric-value' style='color:#196f3d; font-size:11pt;'>" << edBt * 100.0 << "</td><td style='font-weight: bold; color: #196f3d;'>%</td></tr>";
@@ -160,21 +160,21 @@ void CRelatorio::registrarGraficos(const QPixmap& pixFluxo, const QPixmap& pixSa
     if (!b64Fluxo.empty()) {
         _textoRelatorio += "<tr><td style='border:none;' class='center-plot'>";
         _textoRelatorio += "<img src='data:image/png;base64," + b64Fluxo + "' width='500'/><br>";
-        _textoRelatorio += "<h3>Figura 5.1: Curva de Fluxo Fracionário (fw) e Reta Tangente de Welge</h3>";
+        _textoRelatorio += "<h3>Figura 5.1: Curva de Fluxo Fracionário (fw) e Reta Tangente </h3>";
         _textoRelatorio += "</td></tr>";
     }
 
     if (!b64Sat.empty()) {
         _textoRelatorio += "<tr><td style='border:none;' class='center-plot'>";
         _textoRelatorio += "<img src='data:image/png;base64," + b64Sat + "' width='500'/><br>";
-        _textoRelatorio += "<h3>Figura 5.2: Perfil Espacial de Saturação de Água (Sw vs xD)</h3>";
+        _textoRelatorio += "<h3>Figura 5.2: Perfil de Saturação de Água pela Distância Adimensional (Sw vs xD)</h3>";
         _textoRelatorio += "</td></tr>";
     }
 
     if (!b64Ef.empty()) {
         _textoRelatorio += "<tr><td style='border:none;' class='center-plot'>";
         _textoRelatorio += "<img src='data:image/png;base64," + b64Ef + "' width='500'/><br>";
-        _textoRelatorio += "<h3>Figura 5.3: Histórico de Eficiência de Deslocamento Microscópico (Ed vs PVI)</h3>";
+        _textoRelatorio += "<h3>Figura 5.3: Histórico de Eficiência de Deslocamento (Ed vs PVI)</h3>";
         _textoRelatorio += "</td></tr>";
     }
 

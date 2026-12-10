@@ -392,7 +392,7 @@ void MainWindow::on_btnPlotarSolucao_clicked() {
 
 void MainWindow::plotarResultados() {
     auto calc = simulador->getCalculadora();
-    auto welge = simulador->getWelge();
+    auto choque = simulador->getChoque();
 
     double pvi_input = ui->lePVI->text().toDouble();// bug? não usa?
     double swi = obterSaturacaoInicialUI();
@@ -400,10 +400,10 @@ void MainWindow::plotarResultados() {
     double sw_max = 1.0 - sor;
 
     // Executa Welge passando os parâmetros reais
-    welge->calcularTangente(calc, swi, sw_max);
+    choque->calcularTangente(calc, swi, sw_max);
 
-    double swFrente = welge->getSwFrente();
-    double vel_choque = welge->getInclinacaoChoque();
+    double swFrente = choque->getSwFrente();
+    double vel_choque = choque->getInclinacaoChoque();
     double t_bt = (vel_choque > 1e-6) ? (1.0 / vel_choque) : 1.0;
 
     // -----------------------------------------------------------------
@@ -427,7 +427,7 @@ void MainWindow::plotarResultados() {
     // 2. TANGENTE DE WELGE NO FLUXO FRACIONÁRIO
     // -----------------------------------------------------------------
     if (swFrente > swi + 1e-6) {
-        ui->plotFluxo->graph(1)->setData({swi, welge->getSwMedia()}, {calc->calcularFw(swi), 1.0});
+        ui->plotFluxo->graph(1)->setData({swi, choque->getSwMedia()}, {calc->calcularFw(swi), 1.0});
         ui->plotFluxo->rescaleAxes();
         double yMinF = ui->plotFluxo->yAxis->range().lower;
         double yMaxF = ui->plotFluxo->yAxis->range().upper;
@@ -589,18 +589,18 @@ void MainWindow::on_btnRelatorio_clicked() {
 
         rel.registrarDiagnosticoFisico(nrl, M, Ng);
 
-        // 3. Métricas Avançadas de Welge e Ruptura (BT)
-        auto welge = simulador->getWelge();
+        // 3. Métricas Avançadas de Welge e Irrupção (BT)
+        auto choque = simulador->getChoque();
         double swi = obterSaturacaoInicialUI();
-        double swFrente = welge->getSwFrente();
-        double swMedia = welge->getSwMedia();
-        double vel_choque = welge->getInclinacaoChoque();
+        double swFrente = choque->getSwFrente();
+        double swMedia = choque->getSwMedia();
+        double vel_choque = choque->getInclinacaoChoque();
         double t_bt = (vel_choque > 1e-6) ? (1.0 / vel_choque) : 1.0;
 
         // Cálculo analítico da Eficiência de Deslocamento no exato instante de Breakthrough
         double ed_bt = (swMedia - swi) / (1.0 - swi);
 
-        rel.registrarResultadoWelge(swFrente, swMedia, t_bt, ed_bt);
+        rel.registrarResultadoChoque(swFrente, swMedia, t_bt, ed_bt);
 
         // 4. Parâmetros dinâmicos do tempo digitado na interface
         double pvi_input = ui->lePVI->text().toDouble();

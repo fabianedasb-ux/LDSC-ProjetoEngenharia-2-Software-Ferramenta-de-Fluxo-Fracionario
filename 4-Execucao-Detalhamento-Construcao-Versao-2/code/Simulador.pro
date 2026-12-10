@@ -19,6 +19,7 @@ SOURCES += \
     Main.cpp \
     src/Model/CCalculadoraFluxoFracionario.cpp \
     src/Model/CCelula.cpp \
+    src/Model/CChoque.cpp \
     src/Model/CCurvasPermeabilidadeChierici.cpp \
     src/Model/CCurvasPermeabilidadeCorey.cpp \
     src/Model/CCurvasPermeabilidadeLET.cpp \
@@ -27,7 +28,6 @@ SOURCES += \
     src/Model/CRelatorio.cpp \
     src/Model/CSimulador.cpp \
     src/Model/CSolver.cpp \
-    src/Model/CWelge.cpp \
     src/View/Mainwindow.cpp \
     src/View/QCustomplot.cpp
 
@@ -39,6 +39,7 @@ SOURCES += \
 HEADERS += \
     src/Model/CCalculadoraFluxoFracionario.h \
     src/Model/CCelula.h \
+    src/Model/CChoque.h \
     src/Model/CCurvasPermeabilidadeChierici.h \
     src/Model/CCurvasPermeabilidadeCorey.h \
     src/Model/CCurvasPermeabilidadeLET.h \
@@ -47,7 +48,6 @@ HEADERS += \
     src/Model/CRelatorio.h \
     src/Model/CSimulador.h \
     src/Model/CSolver.h \
-    src/Model/CWelge.h \
     src/Model/ICurvasPermeabilidade.h \
     src/View/Mainwindow.h \
     src/View/QCustomplot.h
@@ -71,3 +71,5 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 
 RESOURCES += \
     src/View/recursos.qrc
+
+win32-g++: QMAKE_CXXFLAGS += -Wa,-mbig-obj

@@ -15,7 +15,7 @@
  * @brief Gerenciador de relatórios técnicos e exportação PDF.
  *
  * Esta classe é responsável por agregar os dados estáticos, os diagnósticos adimensionais,
- * os resultados numéricos do choque de Welge e os gráficos gerados pela interface.
+ * os resultados numéricos do Condição de choque e os gráficos gerados pela interface.
  * O motor interno utiliza a sintaxe HTML5 e CSS3 inline para construir o layout do documento.
  * Posteriormente, o relatório é renderizado vetorizado em formato PDF através
  * das classes nativas QTextDocument e QPdfWriter do Qt.
@@ -67,13 +67,13 @@ public:
     void registrarDiagnosticoFisico(double nrl, double m, double ng);
 
     /**
-     * @brief Destaca os resultados críticos da técnica de Welge no instante de ruptura (Breakthrough).
+     * @brief Destaca os resultados críticos da técnica de Condição de choque no instante de irrupção (Breakthrough).
      * @param swFrente Saturação da água na frente de choque.
      * @param swMedia Saturação média da zona varrida.
-     * @param tempoRuptura Tempo de injeção (PVI) exato no momento do breakthrough.
-     * @param edBt Eficiência de deslocamento volumétrico na ruptura.
+     * @param tempoIrrupção Tempo de injeção (PVI) exato no momento do breakthrough.
+     * @param edBt Eficiência de deslocamento volumétrico na irrupção.
      */
-    void registrarResultadoWelge(double swFrente, double swMedia, double tempoRuptura, double edBt);
+    void registrarResultadoChoque(double swFrente, double swMedia, double tempoIrrupcao, double edBt);
 
     /**
      * @brief Registra o status temporal do instante em que o relatório foi gerado.

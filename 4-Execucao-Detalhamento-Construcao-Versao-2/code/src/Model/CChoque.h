@@ -1,23 +1,23 @@
-#ifndef CWELGE_H
-#define CWELGE_H
+#ifndef CCHOQUE_H
+#define CCHOQUE_H
 
 /**
- * @file CWelge.h
- * @brief Definição da classe CWelge e da construção geométrica da frente de choque.
+ * @file CChoque.h
+ * @brief Definição da classe CChoque e da construção geométrica da frente de choque.
  */
 
 #include "CCalculadoraFluxoFracionario.h"
 
 /**
- * @class CWelge
- * @brief Implementa o método analítico da Tangente de Welge (1952).
+ * @class CChoque
+ * @brief Implementa o método analítico da Condição de choque.
  *
  * Responsável por determinar a saturação da frente de choque (\f$ S_{wf} \f$) e a saturação
  * média (\f$ \bar{S}_w \f$) da zona varrida atrás da frente de avanço.
  *
  * O Método das Características aplicado à equação de Buckley-Leverett pura gera
  * saturações multivaloradas (o chamado perfil "em S"), o que viola a conservação
- * de massa e o princípio da unicidade física. A construção de Welge impõe uma
+ * de massa e o princípio da unicidade física. A Condição de choque impõe uma
  * descontinuidade brusca (choque) que satisfaz a condição de entropia de Oleinik.
  *
  * Geometricamente, o algoritmo localiza o ponto de tangência traçando retas secantes
@@ -27,7 +27,7 @@
  * @author Fabiane da Silva Barros
  * @date Janeiro 2026
  */
-class CWelge {
+class CChoque {
 private:
     double _swFrente;      ///< Saturação na frente de choque (\f$ S_{wf} \f$).
     double _swMedia;       ///< Saturação média da água atrás da frente geométrica (\f$ \bar{S}_w \f$).
@@ -40,15 +40,15 @@ private:
 
 public:
     /**
-     * @brief Construtor padrão da classe CWelge.
+     * @brief Construtor padrão da classe CChoque.
      * Inicializa os atributos termodinâmicos e geométricos com valor nulo.
      */
-    CWelge();
+    CChoque();
 
     /**
      * @brief Destrutor virtual da classe.
      */
-    virtual ~CWelge();
+    virtual ~CChoque();
 
     /**
      * @brief Define o ponto de ancoragem esquerdo da tangente.
@@ -73,7 +73,7 @@ public:
     // --- Getters ---
 
     /**
-     * @brief Recupera a saturação exata onde ocorre a ruptura do perfil de avanço.
+     * @brief Recupera a saturação exata onde ocorre a irrupção do perfil de avanço.
      * @return O valor de \f$ S_{wf} \f$.
      */
     double getSwFrente() const;
@@ -92,4 +92,4 @@ public:
     double getInclinacaoChoque() const;
 };
 
-#endif // CWELGE_H
+#endif // CCHOQUE_H
